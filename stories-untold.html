@@ -356,6 +356,10 @@
   .press-card .src .who{color:var(--soft);text-transform:none;letter-spacing:.02em;font-size:13px}
   .press-card .src a{color:var(--muted);transition:color .25s;width:fit-content}
   .press-card .src a:hover,.press-card .src a:focus-visible{color:var(--accent)}
+  .press-card.featured .feat-label{margin:0;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .press-card.featured ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+  .press-card.featured ul a{font-family:var(--serif);font-weight:340;font-size:1.06rem;line-height:1.4;color:var(--soft);transition:color .25s}
+  .press-card.featured ul a:hover,.press-card.featured ul a:focus-visible{color:var(--accent)}
   @media (max-width:640px){.press-nav{display:none}}
   /* ---------- Composition notes (dialog) ---------- */
   .notes-open{margin-top:34px;background:transparent;color:var(--fg);font:inherit;font-size:13px;cursor:pointer;
@@ -586,6 +590,13 @@
       <figure class="press-card">
         <blockquote>“Stories Untold presents a well-crafted collection of compositions that invites listeners to pay close attention.”</blockquote>
         <figcaption class="src"><span class="who">Kyle Simpler</span><a href="https://www.allaboutjazz.com/stories-untold-nitsan-kolko-adhyaropa-records" target="_blank" rel="noopener">All About Jazz ↗</a></figcaption>
+      </figure>
+      <figure class="press-card featured">
+        <p class="feat-label">Featured in</p>
+        <ul>
+          <li><a href="https://totumrevolutumpress.com/nitsan-kolko-stories-untold/" target="_blank" rel="noopener">Totum Revolutum Press ↗</a></li>
+          <li><a href="https://www.clasicradio.ro/stories-untold/" target="_blank" rel="noopener">Clasic Radio ↗</a></li>
+        </ul>
       </figure>
     </div>
   </section>
